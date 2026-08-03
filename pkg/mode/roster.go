@@ -1,6 +1,7 @@
 package mode
 
 import (
+	"github.com/keepdevops/cofiswarm-mode-sdk/internal/xdgpath"
 	"encoding/json"
 	"os"
 )
@@ -22,7 +23,7 @@ func LoadAgents(path string) ([]Agent, error) {
 		}
 	}
 	if path == "" {
-		path = "/etc/cofiswarm/config/swarm-config.json"
+		path = xdgpath.Config("config", "swarm-config.json")
 	}
 	b, err := os.ReadFile(path)
 	if err != nil {
