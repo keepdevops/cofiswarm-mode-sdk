@@ -8,7 +8,9 @@ Shared mode plugin contract (C++ reference + Go HTTP helpers).
 ## Go usage
 
 ```go
-srv, _ := mode.NewServer("flat", "/etc/cofiswarm/mode-flat/mode-flat.yaml")
+// mode-flat resolves this through its internal/xdgpath: $XDG_CONFIG_HOME/cofiswarm/mode-flat/
+cfg := filepath.Join(os.Getenv("XDG_CONFIG_HOME"), "cofiswarm", "mode-flat", "mode-flat.yaml")
+srv, _ := mode.NewServer("mode-flat", cfg)
 http.ListenAndServe(srv.Addr(), srv.Handler())
 ```
 
