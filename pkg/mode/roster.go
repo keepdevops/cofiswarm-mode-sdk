@@ -1,9 +1,10 @@
 package mode
 
 import (
-	"github.com/keepdevops/cofiswarm-mode-sdk/internal/xdgpath"
 	"encoding/json"
 	"os"
+
+	"github.com/keepdevops/cofiswarm-mode-sdk/internal/xdgpath"
 )
 
 type Agent struct {
