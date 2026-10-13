@@ -8,15 +8,15 @@ import (
 )
 
 const (
-	sseSession   = "session"
-	sseToken     = "token"
-	sseAgentDone = "agent_done"
-	sseStage     = "stage"
-	sseSelected        = "selected"
-	sseSynthesisStart  = "synthesis_start"
-	sseMetrics         = "metrics"
-	sseDone      = "done"
-	sseError     = "error"
+	sseSession        = "session"
+	sseToken          = "token"
+	sseAgentDone      = "agent_done"
+	sseStage          = "stage"
+	sseSelected       = "selected"
+	sseSynthesisStart = "synthesis_start"
+	sseMetrics        = "metrics"
+	sseDone           = "done"
+	sseError          = "error"
 )
 
 type sseWriter struct {
