@@ -1,6 +1,7 @@
 # Orchestration modes (`src2/modes`)
 
-Modes implement `modes::register_mode` ([mode.h](mode.h)) and return envelopes `{ mode, agents, final, meta }`.
+Modes implement `modes::register_mode` ([mode.h](../include/cofiswarm/mode.h)) and return envelopes `{ mode, agents, final, meta }`.
+These C++ sources are legacy reference material in this repo: they depend on `agent.h` / `json.hpp` that are not vendored here, and the `scripts/build_cpp_binaries.sh` / `libmatrix_modes.a` flow described below is not present in this tree.
 
 ## Build artifact
 
